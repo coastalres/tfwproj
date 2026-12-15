@@ -462,7 +462,7 @@
 
       graph = new Dygraph(document.getElementById("graph"), rows, {
         labels: ["Time", ...DEVICES.map(d => d.label)],
-        title: `Water Depth ${fromDate} - ${toDate} @ ${resolution}`,
+        title: `Water Depth – ${fromDate} → ${toDate} @ ${resolution}`,
         xlabel: "Time",
         ylabel: "Depth (m)",
         legend: "always",
