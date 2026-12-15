@@ -54,8 +54,8 @@ a:hover {
 	margin-bottom:1ex;
 	padding-left:6px;
 	padding-right:6px;
-	padding-top:2px;
-	padding-bottom:2px;
+	padding-top:4px;
+	padding-bottom:4px;
 	border-right-width: 1px;
 	border-left-width: 1px;
 	border-right-style: solid;
@@ -107,7 +107,7 @@ a:hover {
 }
 
 .label1 {
-	font-size: 11;
+	font-size: 12;
 	color: #000000;
 	background: #FFCC99 no-repeat left top;
 	position: relative;
@@ -128,14 +128,14 @@ a:hover {
 .SectionBar {
 	color:#6600cc;
 	cursor:hand;
-	font-size:100%;
+	font-size:14;
 	background-repeat: no-repeat;
 	background-position: right top;
 	font-weight: bold;
 	background-color: #CCFFFF;
 	position: static;
 	z-index: 10;
-	width: 100%;
+
 }
 
 .menu {
@@ -188,9 +188,28 @@ a:hover {
 	border-bottom-style:none; 
 	border-bottom-width:1px; 
 	font-family: Verdana, Arial, Helvetica, sans-serif;
-	font-size: 80%;
+	font-size: 110%;
 	font-weight: normal;
 	text-align: right;
+}
+
+.menueitems {
+	border-left-style:none; 
+	border-left-width:medium; 
+	border-right-style:none; 
+	border-right-width:medium; 
+	border-top-style:none; 
+	border-top-width:0px; 
+	border-bottom-style:none; 
+	border-bottom-width:2px; 
+
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-weight: normal;
+	text-align: right;
+	height: 20;
+	font-size: 12;
+	padding-top:3px;
+	padding-bottom:3px;
 }
 
 #navBar {
@@ -302,3 +321,171 @@ p.small-red {
 .bordered-image {
     border: 0px solid white;
 }
+
+/* ================================ */
+
+	* {
+	  box-sizing: border-box;
+	}
+
+	body {
+	  margin: 2;
+	  font-family: Arial, Helvetica, sans-serif;
+	}
+
+	/* The grid: Three equal columns that floats next to each other */
+	.column2 {
+	  float: left;
+	  width: 50%;
+	  padding: 15px;
+	  text-align: center;
+	  font-size: 14px;
+	  cursor: pointer;
+	  color: white;
+	}
+
+	.containerTab {
+	  padding: 5px;
+	  color: white;
+	}
+
+	/* Clear floats after the columns */
+	.row:after {
+	  content: "";
+	  display: table;
+	  clear: both;
+	}
+
+	/* Closable button inside the container tab */
+	.closebtn {
+	  float: right;
+	  color: white;
+	  font-size: 35px;
+	  cursor: pointer;
+	}
+	
+	* {
+	  box-sizing: border-box;
+	}
+
+	/* Create two unequal columns that floats next to each other */
+	
+	.header {
+	  float: left;
+	  flex: 15;	  
+	  width: 100%;
+	  height: 120px;
+	  padding: 6px;
+	  background-color: #70E1E8;
+	}
+
+	.left-h {
+	  width: 8%;
+	  flex: 15;
+	  border: 0px solid red;
+	} 
+
+	.centre-h {
+	  width: 72%;
+	  flex: 15;
+      border: 0px solid red;
+	}
+
+	.right-h {
+	  width: 20%;
+      border: 0px solid red;
+	}
+  
+	.main {
+	  float: left;
+	  width: 100%;	  
+	  height: auto; /* Should be removed. Only for demonstration */
+	  padding: 5px;
+	  background-color: white;
+
+	}
+
+	.left {
+	  width: 10%;
+	  padding: 0px;  
+
+	}
+
+	.centre {
+	  width: 72%;
+	  padding: 2px; 
+	}
+
+	.right {
+	  width: 18%;
+	  padding: 2px; 
+	  height: auto;
+	}
+
+
+
+	/* Clear floats after the columns */
+	.row:after {
+	  content: "";
+	  display: table;
+	  clear: both;
+	}
+	
+	.textcon {
+	   border:1px solid #FF6633; 
+	   text-align: left; 
+       margin: 2px;
+		position: relative;
+		z-index: 10;
+		top: 0;
+		left: auto;
+		padding-left:6px;
+		padding-right:6px;
+		padding-top:0px;
+		padding-bottom:0px;
+		height: inherit;
+	    overflow-y: auto;
+		
+    } 
+
+	.footer {
+	   width: 100%;
+	   border:1px solid #C0C0C0; 
+	   text-align: center; 
+       margin: 0px;
+	   background-color: #C0C0C0;
+	   height: auto;
+       padding-top:3px;
+	   padding-bottom:3px;		 
+	}
+
+	.caption1 {
+		color:#0c9b18;
+		cursor:hand;
+		font-size:14;
+		background-repeat: no-repeat;
+		font-weight: bold;
+		background-color: #CCFFFF;
+		width: 100%;
+		padding-top:0px;
+		text-align: center; 
+		}
+
+	img.center {
+		display: block;
+		margin-left: auto;
+		margin-right: 15x;
+		margin-top: 15px;
+		padding: 2px;	
+	}
+
+	/* Simple styling for the list */
+	figure {
+		display: block;              /* Ensure block-level behavior */
+		text-align: right;           /* Aligns the figure to the right */
+		margin: 0;                   /* Removes all margins */
+	}
+
+	figcaption {
+	text-align: center;            /* Optional: align caption to the left */
+	}
