@@ -1,5 +1,6 @@
 <html>
 <head>
+	<meta charset="utf-8">
 	<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
 	<title>Welcome</title>
 	<link rel="stylesheet" type="text/css" href="./css/tfwproj.css">
@@ -519,8 +520,8 @@
 
       const summary = DEVICES.map(d => d.label).join(" · ");
       document.getElementById("status").textContent =
-        `[${new Date().toLocaleTimeString()}] ${rows.length} timestamps @ ${resolution} ï¿½ ${summary}` +
-        (userAnnots.length ? `  ï¿½  ${userAnnots.length} pinned` : "");
+        `[${new Date().toLocaleTimeString()}] ${rows.length} timestamps @ ${resolution} · ${summary}` +
+        (userAnnots.length ? `  ·  ${userAnnots.length} pinned` : "");
     }
 
     // =====================================================================
