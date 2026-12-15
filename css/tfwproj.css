@@ -460,14 +460,14 @@ p.small-red {
 	}
 
 	.caption1 {
-		color:#0c9b18;
-		cursor:hand;
-		font-size:14;
-		background-repeat: no-repeat;
-		font-weight: bold;
-		background-color: #CCFFFF;
+		color:red
+		cursor: hand;
 		width: 100%;
-		padding-top:0px;
+		font-size:14;
+		font-style: italic;
+		font-weight: bold;
+		background-repeat: no-repeat;
+		padding-top:2px;
 		text-align: center; 
 		}
 
@@ -484,8 +484,28 @@ p.small-red {
 		display: block;              /* Ensure block-level behavior */
 		text-align: right;           /* Aligns the figure to the right */
 		margin: 0;                   /* Removes all margins */
+		width: auto; 
+		overflow:visible; 
+		float: right"
 	}
 
 	figcaption {
-	text-align: center;            /* Optional: align caption to the left */
+		text-align: center;            /* Optional: align caption to the left */
+		color:red;
+		font-style: italic;
+ 	}
+
+	.right>div {
+		height: 100%;
+		width: 100%;
+		display: flex;
+		justify-content: flex-end;
 	}
+
+.leftd, .rightd {
+  height: 100vh;
+  flex: 1;
+  border: 1px dotted blue;
+  display: flex;
+  align-items: center;
+}
