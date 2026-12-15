@@ -64,3 +64,69 @@ function add_footer() {
 
 
 // Load data when page loads
+
+function loadTable_2(data, n) {
+    const container = document.getElementById(n);
+
+    if (!container) {
+        console.error(`Container with ID "${n}" not found.`);
+        return;
+    }
+
+    // Clear existing rows
+    container.innerHTML = "";
+
+    // Create rows
+    data.forEach(item => {
+        if (!Array.isArray(item) || item.length < 2) {
+            console.warn("Invalid item format:", item);
+            return;
+        }
+
+        const row = document.createElement("div");
+        row.className = "table-row";
+
+        const cell = document.createElement("div");
+        cell.className = "table-cell underlined";
+
+        const link = document.createElement("a");
+        link.href = item[1];
+        link.textContent = item[0];
+
+        cell.appendChild(link);
+        row.appendChild(cell);
+        container.appendChild(row);
+    });
+}
+
+function loadTable_3(data, n) {
+    const container = document.getElementById(n);
+    
+    if (!container) {
+        console.error(`Container with ID "${n}" not found.`);
+        return;
+    }
+
+    // Clear existing rows
+    container.innerHTML = "<ul>";
+
+    //const tbody = document.querySelector(`#${n} tbody`);
+    // Clear existing rows
+    //tbody.innerHTML = "";
+
+    data.forEach(item => {
+         if (!Array.isArray(item) || item.length < 2) {
+            console.warn("Invalid item format:", item);
+            return;
+        }
+       
+        const row = document.createElement("div");
+        row.className = "table-row";
+        row.id = "nav";
+
+        row.innerHTML = `
+            <li> <strong> <a href="${item[1]}"> ${item[0]}</a></li>
+        `;
+        container.appendChild(row);
+    });
+}
