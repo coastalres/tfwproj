@@ -517,10 +517,10 @@
 
       attachCursorHandlers(graph);
 
-      const summary = DEVICES.map(d => d.label).join(" ï¿½ ");
+      const summary = DEVICES.map(d => d.label).join(" · ");
       document.getElementById("status").textContent =
-        `[${new Date().toLocaleTimeString()}] ${rows.length} timestamps @ ${resolution} ï¿½ ${summary}` +
-        (userAnnots.length ? `  ï¿½  ${userAnnots.length} pinned` : "");
+        `[${new Date().toLocaleTimeString()}] ${rows.length} timestamps @ ${resolution} — ${summary}` +
+        (userAnnots.length ? `   ·   ${userAnnots.length} pinned` : "");
     }
 
     // =====================================================================
