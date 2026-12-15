@@ -495,13 +495,6 @@ p.small-red {
 		font-style: italic;
  	}
 
-	.right>div {
-		height: 100%;
-		width: 100%;
-		display: flex;
-		justify-content: flex-end;
-	}
-
 .leftd, .rightd {
   height: 100vh;
   flex: 1;
