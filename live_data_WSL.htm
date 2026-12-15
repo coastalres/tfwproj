@@ -1,5 +1,6 @@
 <html>
 <head>
+	<meta charset="utf-8">
 	<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
 	<title>TfW Project</title>
 	<link rel="stylesheet" type="text/css" href="./css/tfwproj.css">
@@ -461,7 +462,7 @@
 
       graph = new Dygraph(document.getElementById("graph"), rows, {
         labels: ["Time", ...DEVICES.map(d => d.label)],
-        title: `Water Depth ${fromDate} - ${toDate} @ ${resolution}`,
+        title: `Water Depth – ${fromDate} → ${toDate} @ ${resolution}`,
         xlabel: "Time",
         ylabel: "Depth (m)",
         legend: "always",
