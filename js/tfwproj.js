@@ -9,7 +9,7 @@ data1 = Array(
   ["-----------------",""],
   ["Data","data.htm"],
  
-  ["Live Date","live_data_WSL.htm"],
+  ["Live Data","live_data_WSL.htm"],
   ["Publications","publications.htm"],
   ["-----------------",""],
     );
