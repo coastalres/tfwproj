@@ -99,6 +99,29 @@ function loadTable_2(data, n) {
     });
 }
 
+function loadTable_0(data, n) {
+    const container = document.getElementById(n);
+
+    if (!container) {
+        console.error(`Container with ID "${n}" not found.`);
+        return;
+    }
+
+    // Clear existing rows
+    container.innerHTML = ""
+	container.innerHTML += `
+	          <div class="label1"> Contents </div>
+		  
+			  `;
+    //container.appendChild("<div class="label1"> Contents </div>");
+	data.forEach(item => {
+		container.innerHTML += `
+			  <div class="contents"><a href="${item[1]}"> ${item[0]}</a></div>	
+			  `;
+		
+	})
+}
+
 function loadTable_3(data, n) {
     const container = document.getElementById(n);
     
@@ -108,8 +131,7 @@ function loadTable_3(data, n) {
     }
 
     // Clear existing rows
-    container.innerHTML = "<ul>";
-
+    container.innerHTML = "";
     //const tbody = document.querySelector(`#${n} tbody`);
     // Clear existing rows
     //tbody.innerHTML = "";
@@ -129,4 +151,23 @@ function loadTable_3(data, n) {
         `;
         container.appendChild(row);
     });
+}
+
+function loadTable_4(data) {
+    document.writeln('<div id="nav">')
+    document.writeln('<ul>')
+    iLink=data.length;
+    docName=document.location.href;
+    dirN=docName.substring(0,docName.indexOf(dirN))+dirN
+    if(docName.indexOf(".htm")<0) docName=docName+"default.htm";
+    for (i=0;i<iLink;i++) { 
+        if (docName.indexOf(dirN+data[i][1])<0) {
+            document.writeln('<li><a href="'+dirN+data[i][1]+'">' + data[i][0] + '</a></li>')
+        }
+        else {
+            document.writeln('<li> <strong>'+tLink[i][0]+'</strong></li>')
+        }
+    };
+    document.writeln('</ul>')
+    document.writeln('</div>')
 }
