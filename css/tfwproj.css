@@ -299,7 +299,7 @@ p.small-red {
 
 .container {
   position: relative; /* needed for absolute positioning */
-  width: 400px;
+  width: auto;
   margin: auto;
 }
 
@@ -447,8 +447,8 @@ p.small-red {
 		left: auto;
 		padding-left:6px;
 		padding-right:6px;
-		padding-top:0px;
-		padding-bottom:0px;
+		padding-top:6px;
+		padding-bottom:6px;
 		height: inherit;
 	    overflow-y: auto;
 		
