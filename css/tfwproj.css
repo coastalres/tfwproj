@@ -287,9 +287,10 @@ div.title {
 
 .title-red {
 	color:red;
-	text-align:left;
+	text-align: left;
 	font-size:20pt;
 	font-weight: bold;/* Make text bold */
+	padding: 10px;
   }
 
 p.small-red {
@@ -328,184 +329,206 @@ p.small-red {
 
 /* ================================ */
 
-	* {
-	  box-sizing: border-box;
-	}
-
-	body {
-	  margin: 2;
-	  font-family: Arial, Helvetica, sans-serif;
-	}
-
-	/* The grid: Three equal columns that floats next to each other */
-	.column2 {
-	  float: left;
-	  width: 50%;
-	  padding: 15px;
-	  text-align: center;
-	  font-size: 14px;
-	  cursor: pointer;
-	  color: white;
-	}
-
-	.containerTab {
-	  padding: 5px;
-	  color: white;
-	}
-
-	/* Clear floats after the columns */
-	.row:after {
-	  content: "";
-	  display: table;
-	  clear: both;
-	}
-
-	/* Closable button inside the container tab */
-	.closebtn {
-	  float: right;
-	  color: white;
-	  font-size: 35px;
-	  cursor: pointer;
-	}
-	
-	* {
-	  box-sizing: border-box;
-	}
-
-	/* Create two unequal columns that floats next to each other */
-	
-	.header {
-	  float: left;
-	  flex: 15;	  
-	  width: 100%;
-	  height: 120px;
-	  padding: 3px;
-	  background-color: #70E1E8;
-	}
-
-	.left-h {
-	  width: 8%;
-	  flex: 15;
-	  border: px solid red;
-	  overflow-y: auto;
-	} 
-
-	.centre-h {
-	  width: 72%;
-	  flex: 15;
-      border: 0px solid red;
-	}
-
-	.right-h {
-	  width: 18%;
-      border: 0px solid red;
-	}
-  
-	.main {
-	  float: left;
-	  width: 100%;	  
-	  padding: 5px;
-	  background-color: white;
-
-	}
-
-	.left {
-	  width: 10%;
-	  padding: 0px;  
-	  height: auto;
-	  overflow-y:inherit;
-
-	}
-
-	.centre {
-	  width: 72%;
-	  padding: 2px; 
-	}
-
-	.right {
-	  width: 18%;
-	  padding: 2px; 
-	  height: auto;
-	}
-
-
-
-	/* Clear floats after the columns */
-	.row:after {
-	  content: "";
-	  display: table;
-	  clear: both;
-	}
-	
-	.textcon {
-	   border:1px solid #FF6633; 
-	   text-align: left; 
-       margin: 2px;
-		position: relative;
-		z-index: 10;
-		top: 0;
-		left: auto;
-		padding-left:6px;
-		padding-right:6px;
-		padding-top:6px;
-		padding-bottom:6px;
-		height: inherit;
-	    overflow-y: auto;
-		
-    } 
-
-	.footer {
-	   width: 100%;
-	   border:1px solid #C0C0C0; 
-	   text-align: center; 
-       margin: 0px;
-	   background-color: #C0C0C0;
-	   height: auto;
-       padding-top:3px;
-	   padding-bottom:3px;		 
-	}
-
-	.caption1 {
-		color:red
-		cursor: hand;
-		width: 100%;
-		font-size:14;
-		font-style: italic;
-		font-weight: bold;
-		background-repeat: no-repeat;
-		padding-top:2px;
-		text-align: center; 
-		}
-
-	img.center {
-		display: block;
-		margin-left: auto;
-		margin-right: 15x;
-		margin-top: 15px;
-		padding: 2px;	
-	}
-
-	/* Simple styling for the list */
-	figure {
-		display: block;              /* Ensure block-level behavior */
-		text-align: right;           /* Aligns the figure to the right */
-		margin: 0;                   /* Removes all margins */
-		width: auto; 
-		overflow:visible; 
-		float: right"
-	}
-
-	figcaption {
-		text-align: center;            /* Optional: align caption to the left */
-		color:red;
-		font-style: italic;
- 	}
-
-.leftd, .rightd {
-  height: 100vh;
-  flex: 1;
-  border: 1px dotted blue;
-  display: flex;
-  align-items: center;
+* {
+	box-sizing: border-box;
 }
 
+body {
+	margin: 2;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+/* The grid: Three equal columns that floats next to each other */
+.column2 {
+	float: left;
+	width: 50%;
+	padding: 15px;
+	text-align: center;
+	font-size: 14px;
+	cursor: pointer;
+	color: white;
+}
+
+.containerTab {
+	padding: 5px;
+	color: white;
+}
+
+/* Clear floats after the columns */
+.row:after {
+	content: "";
+	display: table;
+	clear: both;
+}
+
+/* Closable button inside the container tab */
+.closebtn {
+	float: right;
+	color: white;
+	font-size: 35px;
+	cursor: pointer;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+/* Create two unequal columns that floats next to each other */
+
+.header {
+	float: left;
+	flex: 15;	  
+	width: 100%;
+	height: 120px;
+	padding: 3px;
+	background-color: #70E1E8;
+	background-image: url(../images/studyarea.png);							
+	background-repeat: repeat;
+	background-position: center middle;
+}
+
+.left-h {
+	width: 10%;
+	flex: 15;
+	border: 0px solid red;
+	overflow-y: auto;
+	text-align: center;
+	justify-content: center;
+} 
+
+.centre-h {
+	width: 72%;
+	flex: 15;
+	border: 0px solid red;
+	text-align: center;	  
+	justify-content: center;
+
+}
+
+.right-h {
+	width: 18%;
+	align-items:center;
+	border: 0px solid red;
+	text-align: center;
+	justify-content: center;
+	padding: 3px;
+
+}
+  
+.main {
+	float: left;
+	width: 100%;	  
+	padding: 5px;
+	background-color: white;
+
+}
+
+.left {
+	width: 10%;
+	padding: 0px;  
+	height: auto;
+	overflow-y:inherit;
+
+}
+
+.centre {
+	width: 72%;
+	padding: 2px; 
+}
+
+.right {
+	width: 18%;
+	padding: 2px; 
+	height: auto;
+}
+
+
+
+/* Clear floats after the columns */
+.row:after {
+	content: "";
+	display: table;
+	clear: both;
+}
+
+.textcon {
+	border:1px solid #FF6633; 
+	text-align: left; 
+	margin: 2px;
+	position: relative;
+	z-index: 10;
+	top: 0;
+	left: auto;
+	padding-left:6px;
+	padding-right:6px;
+	padding-top:6px;
+	padding-bottom:6px;
+	height: inherit;
+	overflow-y: auto;
+	
+} 
+
+.footer {
+	width: 100%;
+	border:1px solid #C0C0C0; 
+	text-align: center; 
+	margin: 0px;
+	background-color: #C0C0C0;
+	height: auto;
+	padding-top:3px;
+	padding-bottom:3px;		 
+}
+
+.caption1 {
+	color:red
+	cursor: hand;
+	width: 100%;
+	font-size:14;
+	font-style: italic;
+	font-weight: bold;
+	background-repeat: no-repeat;
+	padding-top:2px;
+	text-align: center; 
+	}
+
+img.center {
+	display: block;
+	margin-left: auto;
+	margin-right: 15x;
+	margin-top: 15px;
+	padding: 2px;	
+}
+
+/* Simple styling for the list */
+figure {
+	display: block;              /* Ensure block-level behavior */
+	text-align: right;           /* Aligns the figure to the right */
+	margin: 0;                   /* Removes all margins */
+	width: auto; 
+	overflow:visible; 
+	float: right"
+}
+
+figcaption {
+	text-align: center;            /* Optional: align caption to the left */
+	color:red;
+	font-style: italic;
+}
+
+.leftd, .rightd {
+	height: 100vh;
+	flex: 1;
+	border: 1px dotted blue;
+	display: flex;
+	align-items: center;
+}
+#masthead{
+	background-color: #70E1E8;
+	background-image: url();							
+	background-repeat: repeat;
+	background-position: center 0;
+}			
+
+#masthead #titles a, #masthead .blog-title, #masthead .blog-title a {
+	color: #ffffff;
+}	

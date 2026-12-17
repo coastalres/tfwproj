@@ -1,15 +1,17 @@
 data1 = Array(
   ["Welcome","./"],
   ["Overview","overview.htm"],
-  ["Work Packages","wps.htm"],
+  ["Research Framework","research_framework.htm"],
   ["Field Monitoring","field_work.htm"],
   ["Weather Modelling","weather_modelling.htm"],
   ["Hydraulic Modelling","hydro_modelling.htm"],
   ["Flood Risk Analysis","flood_risk.htm"],
-  ["--------------",""],
+  ["-----------------",""],
+  ["Data","data.htm"],
+ 
   ["Live Date","live_data_WSL.htm"],
   ["Publications","publications.htm"],
-  ["Data (Restricted)","data.htm"],
+  ["-----------------",""],
     );
 
 link1 = Array(
