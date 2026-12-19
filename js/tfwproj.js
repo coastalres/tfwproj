@@ -6,12 +6,12 @@ data1 = Array(
   ["Weather Modelling","weather_modelling.htm"],
   ["Hydraulic Modelling","hydro_modelling.htm"],
   ["Flood Risk Analysis","flood_risk.htm"],
-  ["-----------------",""],
+  ["---------------",""],
   ["Data","data.htm"],
  
   ["Live Data","live_data_WSL.htm"],
   ["Publications","publications.htm"],
-  ["-----------------",""],
+  ["",""],
     );
 
 link1 = Array(
@@ -87,9 +87,10 @@ function loadTable_2(data, n) {
 
         const row = document.createElement("div");
         row.className = "table-row";
+        row.id="nav"
 
         const cell = document.createElement("div");
-        cell.className = "table-cell underlined";
+        cell.className = "underlined";
 
         const link = document.createElement("a");
         link.href = item[1];
@@ -112,15 +113,13 @@ function loadTable_0(data, n) {
     // Clear existing rows
     container.innerHTML = ""
 	container.innerHTML += `
-	          <div class="label1"> Contents </div>
-		  
+	          <div class="menu-t"> Contents </div>
 			  `;
     //container.appendChild("<div class="label1"> Contents </div>");
 	data.forEach(item => {
 		container.innerHTML += `
-			  <div class="contents"><a href="${item[1]}"> ${item[0]}</a></div>	
-			  `;
-		
+			  <div class="menu-i"><a href="${item[1]}"> ${item[0]}</a></div>	
+			  `;		
 	})
 }
 

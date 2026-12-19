@@ -1,43 +1,137 @@
-/*************************************************
- *   For tfwproj
- *
- *************************************************/
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-a:link, a:visited {
-	color:#0000FF;
-	text-decoration: none;
-}
+	body {
+	margin: 2;
+	font-family: Arial, Helvetica, sans-serif;
+	}
 
-a:hover {
-	color:#CC0000;
-	text-decoration: underline;
-}
+	.red {color:red}
+	.author {color:blue; cursor:hand; font-size:9pt}
+	.indent {margin-left:0in; font-size:9pt}
 
-.tabh {
-	border-left:1px solid #FFFFFF; 
-	border-right:1px solid #FFFFFF; 
-	font-size: 100%;
-	color: #000000;
-	background: #CCFFFF url('../images/icons/corner_bottom_leftS.gif') no-repeat right top;
-	font-size: 11;
-	clear: both;
-	position: relative;
-	z-index: 10;
-	top: 0;
-	left: 0;
-	margin-left:8px;
-	margin-right:8px;
-	margin-top:0;
-	margin-bottom:1ex;
-	padding-left:6px;
-	padding-right:6px;
-	padding-top:2px;
-	padding-bottom:2px;
-	clip: rect(auto auto auto auto);
-	font-family: Verdana, Arial, Helvetica, sans-serif;
-	font-size: 90%;
-	font-weight: bold;
-	text-align: left;
+    a:link, a:visited {
+	    color:#0000FF;
+	    text-decoration: none;
+    }
+
+    a:hover {
+	    color:#CC0000;
+	    text-decoration: underline;
+    }
+
+
+    a:link
+    {
+      color: #CC3300;
+    }
+
+    a:active
+    {
+      color: rgb(153, 102, 153);
+    }
+
+    a:visited
+    {
+      color: #0033FF;
+    }
+
+    .header {
+      display: grid;
+      grid-template-columns: 200px 65% 1fr; /* fixed | equal | equal */
+      font-family: Arial, sans-serif;
+	  gap: 1px;
+      padding: 2px;
+   	  background-image: url(../images/studyarea.png);							
+	  background-repeat: repeat;
+	  background-position: center middle;	  
+      align-items: center;     /* vertical center */
+    }
+
+    .header-left {
+      color: #fff;
+      padding: 1rem;
+  	  margin: auto; /* centers horizontally */
+		width: 200px;
+	    text-align: center; 
+	    justify-content: center; /* horizontal center */
+    }
+
+    .header-mid {
+      padding: 1rem;
+      padding: 20px;  
+      text-align: left;     
+      justify-content: center; /* horizontal center */
+    }
+
+    .header-right {
+      padding: 1rem;
+  	  text-align: center; 
+	  justify-content: center; /* horizontal center */
+      align-items: center;     /* vertical center */	  
+    }
+	
+	.footer {
+		width: 100%;
+		border:1px solid #C0C0C0; 
+		text-align: center; 
+		margin: 0px;
+		background-color: #C0C0C0;
+		height: auto;
+		padding-top:3px;
+		padding-bottom:3px;		 
+	}
+
+  .title-red {
+    color:red;
+    font-size:20pt;
+    font-weight: bold;/* Make text bold */
+  }
+
+  .content {
+    display: grid;
+    grid-template-columns: 200px 70% 1fr; /* fixed | equal | equal */
+    font-family: Arial, sans-serif;
+    gap: 1px;
+    padding: 2px;							
+    background-repeat: repeat;
+    background-position: center middle;	  
+    align-items: top;     /* vertical center */
+  }
+
+  .left {
+    width: 200px;
+    padding: 0px;  
+    height: auto;
+    background-color: #CCFFFF;
+  }
+
+  .mid {
+    padding: 2px; 
+
+  }
+
+  .right {
+    padding: 2px; 
+    height: auto;
+    border:0px solid #FF6633; 
+  }
+
+  .SectionBar {
+    color:#6600cc;
+    cursor:hand;
+    font-size:12pt;
+	padding: 6px;
+	padding-left:2px;
+    background-repeat: no-repeat;
+    background-position: right top;
+    font-weight: bold;
+    background-color: #CCFFFF;
+    position: static;
+
 }
 
 .tabc {
@@ -70,47 +164,36 @@ a:hover {
 	text-align: left;
 	display: flex;
     justify-content: left;
-
 }
 
-.tabt {
-	border: 5px solid #FFFFFF;
-}
-
-.tabct {
-	color: #FFFFFF;
-	background: #FF6633 no-repeat -2px top;
-	clear: both;
+.content-text {
+	border:1px solid #FF6633; 
+	text-align: left; 
+	margin: 5px;
 	position: relative;
 	z-index: 10;
 	top: 0;
-	left: 0;
-	right: auto;
-	margin-left:0px;
-	margin-right:0px;
-	margin-top:0;
-	margin-bottom:1ex;
+	left: auto;
 	padding-left:6px;
 	padding-right:6px;
-	padding-top:2px;
-	padding-bottom:2px;
-	border-right-width: 1px;
-	border-left-width: 1px;
-	border-right-style: solid;
-	border-left-style: solid;
-	border-top-color: #FFFFFF;
-	border-right-color: #FFFFFF;
-	border-bottom-color: #FFFFFF;
-	border-left-color: #FFFFFF;
-	font-family: Verdana, Arial, Helvetica, sans-serif;
-	font-size: 90%;
-	font-weight: bold;
-	text-align: left;
+	padding-top:6px;
+	padding-bottom:10px;
+	overflow-y: auto;
+    font-family: Arial, sans-serif;
+	
+} 
+
+.caption {
+	text-align: center; 
+	border-style: none; 
+	border-width: thin;
+	background-color: #CCFFFF;
+	font-style: italic;
 }
 
-.label1 {
+.menu-t {
 	font-family: Verdana, Arial, Helvetica, sans-serif;	
-	font-size: 14;
+	font-size: 12pt;
 	color: #000000;
 	background: #FFCC99 no-repeat left top;
 	position: relative;
@@ -124,65 +207,7 @@ a:hover {
 	text-align: right;
 }
 
-.red {color:red}
-.author {color:blue; cursor:hand; font-size:9pt}
-.indent {margin-left:0in; font-size:9pt}
-
-.SectionBar {
-	color:#6600cc;
-	cursor:hand;
-	font-size:14;
-	background-repeat: no-repeat;
-	background-position: right top;
-	font-weight: bold;
-	background-color: #CCFFFF;
-	position: static;
-	z-index: 10;
-
-}
-
-.menu {
-	font-family: Verdana, Arial, Helvetica, sans-serif;
-	font-size: 14;
-	color: #000000;
-	background-color: #CCFFFF;
-	clear: both;
-	position: static;
-	z-index: auto;
-	top: auto;
-	left: auto;
-	clip:        rect(auto,auto,auto,auto);
-	width: 100%;
-	margin: 0;
-	padding: 2px;
-	cursor: hand;
-	filter: BlendTrans(Duration=10);
-	font-weight: bold;
-	right: auto;
-	bottom: auto;
-}
-
-.submenu {
-	font-size: 90%;
-	color: #000000;
-	background: no-repeat right top;
-	clear: both;
-	position: static;
-	z-index: auto;
-	top: auto;
-	left: auto;
-	clip: rect(auto,auto,auto,auto);
-	width: 100%;
-	margin: 0;
-	padding: 1px 3px 5px;
-	cursor: hand;
-	filter: BlendTrans(Duration=10);
-	font-weight: lighter;
-	right: auto;
-	bottom: auto;
-}
-
-.underlined {
+.menu-i {
 	border-left-style:none; 
 	border-left-width:medium; 
 	border-right-style:none; 
@@ -191,322 +216,32 @@ a:hover {
 	border-top-width:1px; 
 	border-bottom-style:none; 
 	border-bottom-width:1px; 
-	font-family: Verdana, Arial, Helvetica, sans-serif;
-	font-size: 110%;
+	font-family: Verdana, Arial, Helvetica, sans-serif;	
+	font-size: 10.5pt;
 	font-weight: normal;
 	text-align: right;
 }
 
-.contents {
-	border-left-style:none; 
-	border-left-width:medium; 
-	border-right-style:none; 
-	border-right-width:medium; 
-	border-top-style:none; 
-	border-top-width:0px; 
-	border-bottom-style:none; 
-	border-bottom-width:2px; 
-	font-family: Verdana, Arial, Helvetica, sans-serif;
-	font-weight: normal;
-	text-align: right;
-	height: 20;
-	font-size: 12;
-	padding-top:3px;
-	padding-bottom:3px;
-	background-color: #CCFFFF;
-}
+#nav a {
 
-#navBar {
-	margin: 0 82% 100% 0;
-	padding: 0px;
-	background-color: #E4E4E4;
-	border-right: 1px solid #ffffff;
-	border-bottom: 1px solid #ffffff;
-	/*border-top: 1px solid #003399;*/
-}
-
-.tdm {
-	border-left-style:none; 
-	border-left-width:medium; 
-	border-right-style:none; 
-	border-right-width:medium; 
-	border-top-style:solid; 
-	border-top-width:1px; 
-	border-bottom-style:solid; 
-	border-bottom-width:0px; 
-	text-align:right;
-  }
-
-.title-red {
-	color:red;
-	text-align: right;
-	font-size:20pt;
-	font-weight: bold;/* Make text bold */
-  }
-
-p.small-red {
-  font-size:20pt;
-  color:red;
-}
-
-.lead-semic {
-	background: #70E1E8 url("../images/icons/leftsemic.jpg")  ;
-	background-size: 27px 27px;
-}
-
-.caption {
-	text-align: center; 
-	border-style: none; 
-	border-width: medium;
-	background-color: #CCFFFF;
-	font-style: italic;
-}
-
-.subtitle {
-	background: url('../images/icons/a_lg_rgh_off.gif') no-repeat left;
-	background-size: 10px 10px;
-	font-weight: bold;/* Make text bold */
-	height: 27;
-	border-color: #FF6633;
-	padding-left:15px;
-}
-
-img.center {
 	display: block;
-	margin-left: auto;
-	margin-right: 15x;
-	margin-top: 15px;
-	padding: 2px;	
-	}
-
-div.title {
-	display: flex;
-	align-items: right;
-	justify-content: space-between;
+	padding: 2px;
 }
-
-.title-red {
-	color:red;
-	text-align: left;
-	font-size:20pt;
-	font-weight: bold;/* Make text bold */
-	padding: 10px;
-  }
-
-p.small-red {
-  font-size:20pt;
-  color:red;
-}
-
-.container {
-  position: relative; /* needed for absolute positioning */
-  width: auto;
-  margin: auto;
-}
-
-.top-row {
-  display: flex;
-  bottom: 0;
-  right: 0;
-  justify-content: space-between; /* space between top images */
-  margin-bottom: 2px;
-  
-}
-
-.top-row img {
-  border: 1px solid white;
-}
-
-.bottom-right {
-  position: absolute;
-  height: auto;
-  align-items: center;
-}
-
-.bordered-image {
-    border: 0px solid white;
-}
-
-/* ================================ */
-
-* {
-	box-sizing: border-box;
-}
-
-body {
-	margin: 2;
-	font-family: Arial, Helvetica, sans-serif;
-}
-
-/* The grid: Three equal columns that floats next to each other */
-.column2 {
-	float: left;
-	width: 50%;
-	padding: 15px;
-	text-align: center;
-	font-size: 14px;
-	cursor: pointer;
-	color: white;
-}
-
-.containerTab {
-	padding: 5px;
-	color: white;
-}
-
-/* Clear floats after the columns */
-.row:after {
-	content: "";
-	display: table;
-	clear: both;
-}
-
-/* Closable button inside the container tab */
-.closebtn {
-	float: right;
-	color: white;
-	font-size: 35px;
-	cursor: pointer;
-}
-
-* {
-	box-sizing: border-box;
-}
-
-/* Create two unequal columns that floats next to each other */
-
-.header {
-	float: left;
-	flex: 15;	  
-	width: 100%;
-	height: 100px;
-	padding: 3px;
-	background-color: #70E1E8;
-	background-image: url(../images/studyarea.png);							
-	background-repeat: repeat;
-	background-position: center middle;
-}
-
-.left-h {
-	width: 10%;
-	flex: 15;
-	border: 0px solid red;
-	overflow-y: auto;
-	text-align: center;
-	justify-content: center;
+#nav a:hover, a:focus {
+	background-color: #CC6633;
+	color: #ffffff;
+	display: block;
+	padding: 2px;
+    text-decoration: none;
 } 
 
-.centre-h {
-	width: 72%;
-	flex: 15;
-	border: 0px solid red;
-	text-align: center;	  
-	justify-content: center;
-
-}
-
-.right-h {
-	width: 18%;
-	align-items:center;
-	border: 0px solid red;
-	text-align: center;
-	justify-content: center;
-	padding: 3px;
-
-}
-  
-.main {
-	float: left;
-	width: 100%;	  
-	padding: 5px;
-	background-color: white;
-
-}
-
-.left {
-	width: 10%;
-	padding: 0px;  
-	height: auto;
-	overflow-y:inherit;
-
-}
-
-.centre {
-	width: 72%;
-	padding: 2px; 
-}
-
-.right {
-	width: 18%;
-	padding: 2px; 
-	height: auto;
-}
-
-
-
-/* Clear floats after the columns */
-.row:after {
-	content: "";
-	display: table;
-	clear: both;
-}
-
-.textcon {
-	border:1px solid #FF6633; 
-	text-align: left; 
-	margin: 2px;
-	position: relative;
-	z-index: 10;
-	top: 0;
-	left: auto;
-	padding-left:6px;
-	padding-right:6px;
-	padding-top:6px;
-	padding-bottom:6px;
-	height: inherit;
-	overflow-y: auto;
-	
-} 
-
-.footer {
-	width: 100%;
-	border:1px solid #C0C0C0; 
-	text-align: center; 
-	margin: 0px;
-	background-color: #C0C0C0;
-	height: auto;
-	padding-top:3px;
-	padding-bottom:3px;		 
-}
-
-.caption1 {
-	color:red
-	cursor: hand;
-	width: 100%;
-	font-size:14;
-	font-style: italic;
-	font-weight: bold;
-	background-repeat: no-repeat;
-	padding-top:2px;
-	text-align: center; 
-	}
-
-img.center {
-	display: block;
-	margin-left: auto;
-	margin-right: 15x;
-	margin-top: 15px;
-	padding: 2px;	
-}
-
-/* Simple styling for the list */
 figure {
 	display: block;              /* Ensure block-level behavior */
 	text-align: right;           /* Aligns the figure to the right */
 	margin: 0;                   /* Removes all margins */
 	width: auto; 
 	overflow:visible; 
-	float: right"
+	float: right;
 }
 
 figcaption {
@@ -515,20 +250,28 @@ figcaption {
 	font-style: italic;
 }
 
-.leftd, .rightd {
-	height: 100vh;
-	flex: 1;
-	border: 1px dotted blue;
-	display: flex;
-	align-items: center;
+#text_main P {
+   padding-bottom:8px;
 }
-#masthead{
-	background-color: #70E1E8;
-	background-image: url();							
-	background-repeat: repeat;
-	background-position: center 0;
-}			
 
-#masthead #titles a, #masthead .blog-title, #masthead .blog-title a {
-	color: #ffffff;
-}	
+custom-list {
+list-style-type: square; /* Bullet shape */
+list-style-position: inside; /* Bullet inside text area */
+margin: 0; /* Remove default margin */
+padding: 0; /* Remove default padding */
+}
+
+li {
+background: #f9f9f9; /* Background color for items */
+margin: 2px 0; /* Space between items */
+padding: 2px; /* Inner spacing */
+}
+
+ul  {
+  list-style: square inside url("../images/icons/arrow.gif");
+  padding-left: 5px;
+}
+
+
+
+
