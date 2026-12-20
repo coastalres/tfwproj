@@ -284,9 +284,15 @@ ul  {
 }
 
 img.tfw {
-	height: 40; 
+	height: 40px; 
+	width: auto;
 	alt: "tfwlogo";
 }
 
-
+img.cu {
+	height: 80px; 
+	width: auto;
+	alt: "tfwlogo";
+	alt: "culogo";
+}
 
