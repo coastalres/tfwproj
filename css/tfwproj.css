@@ -41,7 +41,7 @@
 
     .header {
       display: grid;
-      grid-template-columns: 180px 65% 1fr; /* fixed | equal | equal */
+      grid-template-columns: 180px 70% 1fr; /* fixed | equal | equal */
       font-family: Arial, sans-serif;
 	  gap: 0px;
       padding: 2px;
@@ -68,8 +68,8 @@
 
     .header-right {
       padding: 1rem;
-  	  text-align: left; 
-	  justify-content: left; /* horizontal center */
+  	  text-align: center; 
+	  justify-content: center; /* horizontal center */
       align-items: center;     /* vertical center */	  
     }
 	
@@ -110,7 +110,6 @@
 
   .mid {
     padding: 2px; 
-
   }
 
   .right {
@@ -284,7 +283,7 @@ ul  {
 }
 
 img.tfw {
-	height: 40px; 
+	height: 80px; 
 	width: auto;
 	alt: "tfwlogo";
 }
@@ -292,7 +291,6 @@ img.tfw {
 img.cu {
 	height: 80px; 
 	width: auto;
-	alt: "tfwlogo";
 	alt: "culogo";
 }
 
