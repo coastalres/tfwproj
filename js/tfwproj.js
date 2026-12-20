@@ -1,5 +1,5 @@
 data1 = Array(
-  ["Welcome","./"],
+  ["Welcome","index.htm"],
   ["Overview","overview.htm"],
   ["Research Framework","research_framework.htm"],
   ["Field Monitoring","field_work.htm"],
@@ -11,7 +11,7 @@ data1 = Array(
  
   ["Live Data","live_data_WSL.htm"],
   ["Publications","publications.htm"],
-  ["",""],
+
     );
 
 link1 = Array(

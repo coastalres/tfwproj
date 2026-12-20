@@ -41,9 +41,9 @@
 
     .header {
       display: grid;
-      grid-template-columns: 200px 65% 1fr; /* fixed | equal | equal */
+      grid-template-columns: 180px 65% 1fr; /* fixed | equal | equal */
       font-family: Arial, sans-serif;
-	  gap: 1px;
+	  gap: 0px;
       padding: 2px;
    	  background-image: url(../images/studyarea.png);							
 	  background-repeat: repeat;
@@ -55,7 +55,6 @@
       color: #fff;
       padding: 1rem;
   	  margin: auto; /* centers horizontally */
-		width: 200px;
 	    text-align: center; 
 	    justify-content: center; /* horizontal center */
     }
@@ -69,8 +68,8 @@
 
     .header-right {
       padding: 1rem;
-  	  text-align: center; 
-	  justify-content: center; /* horizontal center */
+  	  text-align: left; 
+	  justify-content: left; /* horizontal center */
       align-items: center;     /* vertical center */	  
     }
 	
@@ -93,9 +92,9 @@
 
   .content {
     display: grid;
-    grid-template-columns: 200px 70% 1fr; /* fixed | equal | equal */
+    grid-template-columns: 180px 65% 1fr; /* fixed | equal | equal */
     font-family: Arial, sans-serif;
-    gap: 1px;
+    gap: 0px;
     padding: 2px;							
     background-repeat: repeat;
     background-position: center middle;	  
@@ -103,7 +102,7 @@
   }
 
   .left {
-    width: 200px;
+    width: 100%;
     padding: 0px;  
     height: auto;
     background-color: #CCFFFF;
@@ -188,34 +187,46 @@
 	border-style: none; 
 	border-width: thin;
 	background-color: #CCFFFF;
+	font-size: 10pt;	
 	font-style: italic;
+	font-weight: bold;	
 }
 
 .menu-t {
+	border-left-style:none; 
+	border-left-width:medium; 
+	border-right-style:none; 
+	border-right-width:medium; 
+	border-top-style:none; 
+	border-top-width:0px; 
+	border-bottom-style:none; 
+	border-bottom-width:0px; 	
 	font-family: Verdana, Arial, Helvetica, sans-serif;	
 	font-size: 12pt;
+	font-weight: bold;
+	padding: 2px;
+	margin: 0;
 	color: #000000;
 	background: #FFCC99 no-repeat left top;
+	text-align: right;
 	position: relative;
-	z-index: 5;
-	font-weight: bold;
-	padding: 4px;
-	margin: 0;
+
+
 	visibility: inherit;
 	left: auto;
 	top: auto;
-	text-align: right;
 }
+
 
 .menu-i {
 	border-left-style:none; 
 	border-left-width:medium; 
 	border-right-style:none; 
 	border-right-width:medium; 
-	border-top-style:solid; 
-	border-top-width:1px; 
-	border-bottom-style:none; 
-	border-bottom-width:1px; 
+	border-top-style:none; 
+	border-top-width:0px; 
+	border-bottom-style:solid; 
+	border-bottom-width:2px; 
 	font-family: Verdana, Arial, Helvetica, sans-serif;	
 	font-size: 10.5pt;
 	font-weight: normal;
@@ -223,7 +234,6 @@
 }
 
 #nav a {
-
 	display: block;
 	padding: 2px;
 }
@@ -248,6 +258,7 @@ figcaption {
 	text-align: center;            /* Optional: align caption to the left */
 	color:red;
 	font-style: italic;
+	font-size: 11pt;	
 }
 
 #text_main P {
@@ -272,6 +283,10 @@ ul  {
   padding-left: 5px;
 }
 
+img.tfw {
+	height: 50; 
+	alt: "tfwlogo";
+}
 
 
 
