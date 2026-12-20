@@ -11,6 +11,7 @@ data1 = Array(
  
   ["Live Data","live_data_WSL.htm"],
   ["Publications","publications.htm"],
+  ["Acknowledgements","acknowledgements.htm"],
 
     );
 
