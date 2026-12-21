@@ -294,3 +294,17 @@ img.cu {
 	alt: "culogo";
 }
 
+.table_1 { 
+	background-color: #c4e5eb; 
+	border: 1;
+	cellspacing: 1;
+	bordercolor: white;
+	border-spacing: 30px;
+	padding-top:6px;
+	padding-bottom:10px;
+}
+
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
